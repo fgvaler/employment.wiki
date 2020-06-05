@@ -1,5 +1,13 @@
 # Project Structure
 
+
+give people instruction/guidelines on how to score files
+
+add guide for the modules
+
+the setup fo
+
+
 ## Runnable Files:
 - processing.py
 - make_scores.py
@@ -31,7 +39,7 @@
   - manual_scores.csv
   
 # Data Pipline Visualized
-![](images/pipeline.png)
+![](https://imgur.com/n8RPKhS)
 
 The stages of the pipeline are denoted by the blue rectangles. The python modules are used to transform data from one stage of the pipeline to the next. The data pipeline starts starts off with the raw profile data. The dotted line to the right indicates that a human uses the printed output from processing.py to manually input data into a csv. The only modules not shown in this diagram are helpers.py and plot.py which contain general and plot-related helper functions respectively that are used in various stages of the pipeline.
 
